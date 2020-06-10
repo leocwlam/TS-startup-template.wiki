@@ -20,6 +20,7 @@
 ## Project related Session
 * [Configuration](https://github.com/leocwlam/TS-startup-template/wiki/Configuration)
 * [DI](https://github.com/leocwlam/TS-startup-template/wiki/DI)
+* [Integration] (https://github.com/leocwlam/TS-startup-template/wiki/Integration)
 * [Logging](https://github.com/leocwlam/TS-startup-template/wiki/Logging)
 
 ***
