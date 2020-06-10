@@ -1,14 +1,20 @@
 # Welcome to the TS-startup-template
 ***
 ## User Cases
-* TS-startup-template helps to start up your own new typescript project, which can be service or application.
+* TS-startup-template helps to start up your own new typescript project, which can be service/application.
 * TS-startup-template supports the key features:
-1. Simple Configuration
-1. Simple Logging
-1. Unit Test
-1. Format Code
-1. Build
-1. Prepare code for deployment
+> Simple configuration build in for your app<br />
+> Simple logging build in for your app<br />
+> Unit Test framework build in to help you testing your code<br />
+> Easy to format Code to standard<br />
+> Easy to build your typescript code<br />
+> Prepare code for deployment<br />
+
+***
+## Create Your Project from TS-startup-template
+`$ git clone https://github.com/leocwlam/TS-startup-template.git project`<br />
+`$ cd project                                                           `<br />
+`$ npm install                                                          `<br />
 
 ***
 ## Project related Session
