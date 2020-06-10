@@ -19,4 +19,6 @@
 ## Format the typescript code
 `$ npm run lint`<br />
 `$ npm run format`<br />
- 
+
+## Build typescript code document
+`$ npm run typedoc`<br />
