@@ -13,7 +13,7 @@ The application can start to log the message at console by default<br />
 `logger.silly('Silly message');`<br />
 
 ## **Create**/**Injection** new logger with the existing **Logger** framework
-### Injection the new log way to continue using **AppLogger** class
+### Injection the new logging way and continue using **AppLogger** class
 * **Option 1)**: Overwritten the logging method under **src/di.config.ts**<br />
 `container.bind(Type.ExternalLogger).toFunction(console.log);` // replace '**console.log**' with the custom logging method
 * **Option 2)**: Create the new logger class Inherit **AppLogger** class
@@ -32,6 +32,9 @@ _For Example_<br />
 `import { Type } from './di.type';` // Setup StorageConfig DI under '**src/di.type.ts**'<br />
 `import { CustomLogger } from './lib/logger/custom-logger';`<br />
 `const logger = container.get<CustomLogger >(Type.CustomLogger);` // under '**./src/server.ts**'<br />
+
+
+### Integration with the other logging framework
 
 **Reference**<br />
 * How to setup on [DI](https://github.com/leocwlam/TS-startup-template/wiki/DI)
