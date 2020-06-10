@@ -16,3 +16,6 @@ _For Example_<br />
 `import { Type } from './di.type';` // Setup StorageConfig DI under **src/di.type.ts**<br />
 `import { StorageConfig } from './config/storage-config';` // **StorageConfig** is the new custom config class<br />
 `const webConfig = container.get<StorageConfig>(Type.StorageConfig).config();`<br />
+
+**Reference**<br />
+* How to setup on [DI](https://github.com/leocwlam/TS-startup-template/wiki/DI)
