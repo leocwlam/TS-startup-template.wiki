@@ -8,5 +8,8 @@
 
 ## Example:
 ### Integrate with **[system-logger](https://github.com/leocwlam/system-logger)** ([npm](https://www.npmjs.com/package/system-logger))
+`$ npm i system-logger --save`
+`$ npm i @types/system-logger--save-dev`
+
 
 ### Setup the project as **SERVICE** **[system-service](https://github.com/leocwlam/system-service)** ([npm](https://www.npmjs.com/package/system-service))
