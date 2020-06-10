@@ -18,7 +18,7 @@
 
 ***
 ## Project related Session
-* [Command](https://github.com/leocwlam/TS-startup-template/wiki/CLI-Command)
+* [CLI Command](https://github.com/leocwlam/TS-startup-template/wiki/CLI-Command)
 * [Configuration](https://github.com/leocwlam/TS-startup-template/wiki/Configuration)
 * [DI](https://github.com/leocwlam/TS-startup-template/wiki/DI)
 * [Integration](https://github.com/leocwlam/TS-startup-template/wiki/Integration)
