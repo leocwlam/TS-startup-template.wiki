@@ -2,6 +2,7 @@
 
 ## Build Application
 `$ npm run build`
+The output files will be under **/disc** folder
 
 ## Start Application
 `$ npm start`
@@ -22,3 +23,4 @@
 
 ## Build typescript code document
 `$ npm run typedoc`<br />
+The output files will be generated under **docs/typedoc/** folder
