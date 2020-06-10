@@ -1,6 +1,6 @@
 # Welcome to the TS-startup-template
 ***
-## User Cases
+## Use Cases
 * TS-startup-template helps to start up your own new typescript project, which can be service/application.
 * TS-startup-template supports the following key features:
 > Simple configuration build in for your app<br />
