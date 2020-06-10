@@ -1,8 +1,8 @@
 # CLI Command
 
 ## Build Application
-`$ npm run build`
-The output files will be under **/disc** folder
+`$ npm run build`<br />
+The output files will be under **/dist** folder
 
 ## Start Application
 `$ npm start`
