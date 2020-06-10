@@ -35,6 +35,7 @@ _For Example_<br />
 
 
 ### Integration with the other logging framework
+[Integrate with system-logger](https://github.com/leocwlam/TS-startup-template/wiki/Integration)
 
 **Reference**<br />
 * How to setup on [DI](https://github.com/leocwlam/TS-startup-template/wiki/DI)
