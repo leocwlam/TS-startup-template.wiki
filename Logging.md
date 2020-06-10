@@ -1,12 +1,15 @@
 # Logging
 ## Simple Case
-### Add any new configuration values under **_src/app-config.json_** for app
-The application can get the values as<br />
-`import { Type } from './di.type';`<br />
+The application can start to log the message at console by default<br />
 `import { AppConfig } from './config/app-config';`<br />
-`const appConfig = container.get<AppConfig>(Type.AppConfig).config();`<br />
+`const logger = container.get<AppLogger>(Type.AppLogger);`<br />
 ` `<br />
-`// appConfig.name gets the `**name**` value from `**_src/app-config.json_**<br />
+`logger.error('information message, {stace: '....'});`<br />
+`logger.warn('Warn message, {});`<br />
+`logger.log('information message);`<br />
+`logger.verbose('Verbose message);`<br />
+`logger.debug('Debug message);`<br />
+`logger.silly('Silly message);`<br />
 
 ## Create the **custom Config**
 * Create the new **custom config** class and implement **Config** interface
