@@ -6,8 +6,8 @@
 > Simple configuration build in for your app<br />
 > Simple logging build in for your app<br />
 > Unit Test framework build in to help you testing your code<br />
-> Easy to format Code to standard<br />
-> Easy to build your typescript code<br />
+> Easy to format the typescript code to standard<br />
+> Easy to build the typescript code<br />
 > Prepare code for deployment<br />
 
 ***
