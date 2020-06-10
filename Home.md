@@ -1,1 +1,1 @@
-Welcome to the TS-startup-template wiki!
+Welcome to the TS-startup-template
