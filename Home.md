@@ -11,9 +11,12 @@
 > Prepare code for deployment<br />
 
 ***
-## Create Your Project from TS-startup-template
+## Create your new project from TS-startup-template
 `$ git clone https://github.com/leocwlam/TS-startup-template.git project`<br />
 `$ cd project                                                           `<br />
+`$ git remote set-url origin https://github.com/tester/project.git`<br />
+`$ npx json -I -f package.json -e 'this.name="Project"'`<br />
+`$ npx json -I -f package.json -e 'this.description="Project descripotion"'`<br />
 `$ npm install                                                          `<br />
 
 ***
