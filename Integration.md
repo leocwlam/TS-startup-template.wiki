@@ -11,7 +11,51 @@
 * `$ npm i system-logger --save`<br />
 * `$ npm i @types/system-logger--save-dev`<br />
 * Create **LoggerConfig** class under **src/config/logger-config.ts**<br />
+`import { injectable } from 'inversify';`<br />
+`import { level, LoggerConfiguration } from 'system-logger';`<br />
+`@injectable()`<br />
+`export class LoggerConfig implements LoggerConfiguration {`<br />
+&nbsp;&nbsp;`level: level = level.silly;`<br />
+&nbsp;&nbsp;`silent?: boolean | undefined = false;`<br />
+&nbsp;&nbsp;`externalDisplayFormat?: any = undefined;`<br />
+`}`<br />
+
 * Create **SampleLogger** class under **src/lib/logger/sample-logger.ts**<br />
+`import { inject, injectable } from 'inversify';`<br />
+`import { Type } from '../../di.type';`<br />
+`import { LoggerConfiguration, Logger as SystemLogger } from 'system-logger';`<br />
+`import { Level } from './logger';`<br />
+`import { AppLogger } from './app-logger';`<br />
+`@injectable()`<br />
+`export class SampleLogger extends AppLogger {`<br />
+&nbsp;&nbsp;`private logger: SystemLogger;`<br />
+&nbsp;&nbsp;`public constructor(`<br />
+&nbsp;&nbsp;&nbsp;&nbsp;`@inject(Type.LoggerConfiguration) loggerConfig: LoggerConfiguration) {`<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`super();`<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`this.logger = new SystemLogger(loggerConfig);`<br />
+&nbsp;&nbsp;&nbsp;&nbsp;`}`<br />
+&nbsp;&nbsp;`private systemLogLevel(level: Level) {`<br />
+&nbsp;&nbsp;&nbsp;&nbsp;`switch (level) {`<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`case Level.error:`<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`return 'error';`<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`case Level.warn:`<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`return 'warn';`<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`case Level.info:`<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`return 'info';`<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`case Level.verbose:`<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`return 'verbose';`<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`case Level.debug:`<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`return 'debug';`<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`case Level.silly:`<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`return 'silly';`<br />
+&nbsp;&nbsp;&nbsp;&nbsp;`}`<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`return 'info';`<br />
+&nbsp;&nbsp;`}`<br />
+&nbsp;&nbsp;`protected execute(level: Level, message: string, optional?: any): void {`<br />
+&nbsp;&nbsp;&nbsp;&nbsp;`this.logger.log(this.systemLogLevel(level), message, optional);`<br />
+&nbsp;&nbsp;`}`<br />
+`}`<br />
+
 * Add **DI Type** under **di.type.ts**<br />
 `LoggerConfiguration: Symbol('LoggerConfiguration'),`<br />
 * Modify **DI Config** under **di.config.ts**<br />
