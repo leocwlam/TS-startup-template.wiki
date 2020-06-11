@@ -71,4 +71,6 @@
 
 [Download](https://github.com/leocwlam/TS-startup-template/blob/master/docs/demo/IntegrateLoggerDemo.zip)
 
-### Setup the project as **SERVICE** **[system-service](https://github.com/leocwlam/system-service)** ([npm](https://www.npmjs.com/package/system-service))
+### Setup the project as **Service** **[system-service](https://github.com/leocwlam/system-service)** ([npm](https://www.npmjs.com/package/system-service))
+
+### Setup the project as **Web Service** with **[express](https://github.com/expressjs/express)** ([npm](https://www.npmjs.com/package/express))  
