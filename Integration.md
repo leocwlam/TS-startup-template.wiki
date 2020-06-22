@@ -73,4 +73,7 @@
 
 ### Setup the project as **Service** **[system-service](https://github.com/leocwlam/system-service)** ([npm](https://www.npmjs.com/package/system-service))
 
-### Setup the project as **Web Service** with **[express](https://github.com/expressjs/express)** ([npm](https://www.npmjs.com/package/express))  
+### Setup the project as **Web Service** with **[express](https://github.com/expressjs/express)** ([npm](https://www.npmjs.com/package/express))
+
+### Other
+* Setup the task application **[system-task](https://github.com/leocwlam/system-task)** ([npm]
