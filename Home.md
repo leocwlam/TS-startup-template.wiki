@@ -32,6 +32,9 @@
 `$ git remote set-url origin https://github.com/tester/project.git`<br />
 `$ npx json -I -f package.json -e 'this.name="Project"'`<br />
 `$ npx json -I -f package.json -e 'this.description="Project descripotion"'`<br />
+`$ npx json -I -f package.json -e 'this.version="1.0.0"'`<br />
+`$ npx json -I -f app-config.json -e 'this.name="Project"'`<br />
+`$ npx json -I -f app-config.json -e 'this.description="Project descripotion"'`<br />
 `$ npm install                                                          `<br />
 
 ***
