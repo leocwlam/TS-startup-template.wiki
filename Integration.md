@@ -1,6 +1,16 @@
 # Integration
 
 ## Very simple
+1. Create your custom project<br />
+`$ git clone https://github.com/leocwlam/TS-startup-template.git project`<br />
+`$ cd project`<br />
+`$ git remote set-url origin https://github.com/tester/project.git`<br />
+`$ npx json -I -f package.json -e 'this.name="Project"'`<br />
+`$ npx json -I -f package.json -e 'this.description="Project descripotion"'`<br />
+`$ npx json -I -f package.json -e 'this.version="1.0.0"'`<br />
+`$ npx json -I -f app-config.json -e 'this.name="Project"'`<br />
+`$ npx json -I -f app-config.json -e 'this.description="Project descripotion"'`<br />
+`$ npm install`<br />
 1. Just install another npm component to this project and start using the installed component.<br />
 `$ npm i <PackageName> --save`
 1. If the **Package** requires the **Type Definition**, then needs to install `@Type/<PackageName>` or you need to implement the Type Definition under your project.<br />
@@ -8,6 +18,7 @@
 
 ## Example:
 ### Integrate with **[system-logger](https://github.com/leocwlam/system-logger)** ([npm](https://www.npmjs.com/package/system-logger))
+* Create **[an empty integration-web-service-demo](https://github.com/leocwlam/TS-startup-template#installation)** project from **TS-startup-template**<br />
 * `$ npm i system-logger --save`<br />
 * `$ npm i @types/system-logger--save-dev`<br />
 * Create **LoggerConfig** class under **src/config/logger-config.ts**<br />
