@@ -26,7 +26,7 @@
 > Prepare code for deployment<br />
 
 ***
-## Create your new project from TS-startup-template
+## Create your new custom project from TS-startup-template
 `$ git clone https://github.com/leocwlam/TS-startup-template.git project`<br />
 `$ cd project                                                           `<br />
 `$ git remote set-url origin https://github.com/tester/project.git`<br />
@@ -36,6 +36,17 @@
 `$ npx json -I -f app-config.json -e 'this.name="Project"'`<br />
 `$ npx json -I -f app-config.json -e 'this.description="Project descripotion"'`<br />
 `$ npm install                                                          `<br />
+
+***
+## Deploy your custom project
+* Build project<br />
+`$ npm run build`<br />
+
+* Deploy the following folders and files after the build process<br />
+`dist folder`<br />
+`node_modules folder`<br />
+`package.json`<br />
+`app-config.json`<br />
 
 ***
 ## Project related Session
