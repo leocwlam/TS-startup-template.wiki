@@ -109,7 +109,6 @@
 > * `$ npm i @types/system-service --save-dev`<br />
 > 
 > * Create **ServiceConfig** class under **src/config/service-config.ts**<br />
-> 
 > * Create **DemoConsumer** class with listen queue logic under **src/demo-consumer.ts**
 > * Create **DemoService** class to monitor the service under **src/demo-service.ts**
 > 
