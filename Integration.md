@@ -101,6 +101,7 @@
 
 ## Setup the project as **Service** **[**system-service**](https://github.com/leocwlam/system-service)** ([npm](https://www.npmjs.com/package/system-service))
 > _Create a simple typescript service, which can be integrate with any external message system_
+[**Download**](https://github.com/leocwlam/TS-startup-template/blob/master/docs/demos/IntegrationServiceDemo.zip)
 > <details>
 >   <summary><strong>Click for detail</strong></summary>
 > 
@@ -188,6 +189,7 @@
 ## Other
 ### Setup the task application **[**system-task**](https://github.com/leocwlam/system-task)** ([npm](https://www.npmjs.com/package/system-task))
 > _Create a simple task typescript application_
+[**Download**](https://github.com/leocwlam/TS-startup-template/blob/master/docs/demos/IntegrationTaskDemo.zip)
 > <details>
 >   <summary><strong>Click for detail</strong></summary>
 > 
