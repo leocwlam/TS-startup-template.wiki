@@ -31,7 +31,7 @@
 
 # Example:
 ## Integrate with **[**system-logger**](https://github.com/leocwlam/system-logger)** ([npm](https://www.npmjs.com/package/system-logger))
-_Create a simple application with external logging mechanism_
+> _Create a simple application with external logging mechanism_
 [**Download**](https://github.com/leocwlam/TS-startup-template/blob/master/docs/demos/IntegrationLoggerDemo.zip)
 <details>
   <summary><strong>Click for detail</strong></summary>
@@ -100,14 +100,67 @@ _Create a simple application with external logging mechanism_
 </details>
 
 ## Setup the project as **Service** **[**system-service**](https://github.com/leocwlam/system-service)** ([npm](https://www.npmjs.com/package/system-service))
-_Create a simple typescript service, which can be integrate with any external message system_
+> _Create a simple typescript service, which can be integrate with any external message system_
+> <details>
+>   <summary><strong>Click for detail</strong></summary>
+> 
+> </details>
 
 ## Setup the project as **Web Service** with **[**express**](https://github.com/expressjs/express)** ([npm](https://www.npmjs.com/package/express)) and **swagger**
-_Create a simple **REST API Service** with **swagger** support_
+> _Create a simple **REST API Service** with **swagger** support_
 [**Download**](https://github.com/leocwlam/TS-startup-template/blob/master/docs/demos/IntegrationWebServiceDemo.zip)
-
-### **Swagger** ![Swagger Demo Image](https://github.com/leocwlam/TS-startup-template/blob/master/docs/images/WebServiceSwaggerDemo.png)
+> ### **Swagger** ![Swagger Demo Image](https://github.com/leocwlam/TS-startup-template/blob/master/docs/images/WebServiceSwaggerDemo.png)
+> <details>
+>   <summary><strong>Click for detail</strong></summary>
+> 
+> * Create **[an empty integration-web-service-demo](https://github.com/leocwlam/TS-startup-template#installation)** project from **TS-startup-template**<br />
+> * `$ npm i express --save`<br />
+> * `$ npm i swagger-jsdoc --save`<br />
+> * `$ npm i swagger-ui-express --save`<br />
+> * `$ npm i @types/express --save-dev`<br />
+> * `$ npm i @types/swagger-jsdoc --save-dev`<br />
+> * `$ npm i @types/swagger-ui-express --save-dev`<br />
+> 
+> * Create **WebConfig** class under **src/config/web-config.ts**<br />
+> * Setup **Web Service** system parameters under **web-config.josn**<br />
+> * Create **SwaggerConfig** class under **src/config/swagger-config.ts**<br />
+> * Setup **Swagger plug-in** system parameters under **swagger-config.josn**<br />
+> 
+> * Create **models** Folder
+> * Create **Demo** model class with swagger definition under **src/models/demo.ts**<br />
+> 
+> * Create **controllers** Folder
+> * Create **DemoController** class with swagger definition under **src/controllers/demo-controller.ts**<br />
+> 
+> * Create code swagger code generator logic under **src/swagger.ts**
+> * Create simple code to start express and connect it with controller and swagger under **src/web-service.ts**
+> 
+> * Add **DI Type** under **di.type.ts**<br />
+> `WebConfig: Symbol('WebConfig'),`<br />
+> `SwaggerConfig: Symbol('SwaggerConfig'),`<br />
+> `WebService: Symbol('WebService'),`<br />
+> `DemoController: Symbol('DemoController'),`<br />
+> 
+> * Modify **DI Config** under **di.config.ts**<br />
+> `import { WebConfig } from './config/web-config';`<br />
+> `import { SwaggerConfig } from './config/swagger-config';`<br />
+> `import { WebService } from './web-service';`<br />
+> `import { DemoController } from './controllers/demo-controller';`<br />
+> `container.bind<WebConfig>(Type.WebConfig).to(WebConfig);`<br />
+> `container.bind<SwaggerConfig>(Type.SwaggerConfig).to(SwaggerConfig);`<br />
+> `container.bind<WebService>(Type.WebService).to(WebService);`<br />
+> `container.bind<DemoController>(Type.DemoController).to(DemoController);`<br />
+> 
+> * Modify **server.ts**<br />
+> `import { WebService } from './web-service'`<br />
+> `const webService: WebService = container.get<WebService>(Type.WebService);`<br />
+> `webService.start();`
+> </details>
 
 ## Other
 ### Setup the task application **[**system-task**](https://github.com/leocwlam/system-task)** ([npm](https://www.npmjs.com/package/system-task))
-_Create a simple task typescript application_
+> _Create a simple task typescript application_
+> <details>
+>   <summary><strong>Click for detail</strong></summary>
+> 
+> </details>
