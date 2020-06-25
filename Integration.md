@@ -109,5 +109,5 @@ _Create a simple **REST API Service** with **swagger** support_
 ### **Swagger** ![Swagger Demo Image](https://github.com/leocwlam/TS-startup-template/blob/master/docs/images/WebServiceSwaggerDemo.png)
 
 ## Other
-* Setup the task application **[**system-task**](https://github.com/leocwlam/system-task)** ([npm]
+### Setup the task application **[**system-task**](https://github.com/leocwlam/system-task)** ([npm](https://www.npmjs.com/package/system-task))
 _Create a simple task typescript application_
