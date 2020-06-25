@@ -31,7 +31,7 @@
 
 # Example:
 ## Integrate with **[**system-logger**](https://github.com/leocwlam/system-logger)** ([npm](https://www.npmjs.com/package/system-logger))
-
+_Create a simple application with external logging mechanism_
 [**Download**](https://github.com/leocwlam/TS-startup-template/blob/master/docs/demos/IntegrationLoggerDemo.zip)
 <details>
   <summary><strong>Click for detail</strong></summary>
@@ -100,10 +100,14 @@
 </details>
 
 ## Setup the project as **Service** **[**system-service**](https://github.com/leocwlam/system-service)** ([npm](https://www.npmjs.com/package/system-service))
+_Create a simple typescript service, which can be integrate with any external message system_
 
 ## Setup the project as **Web Service** with **[**express**](https://github.com/expressjs/express)** ([npm](https://www.npmjs.com/package/express)) and **swagger**
-* **Swagger** ![Swagger Demo Image](https://github.com/leocwlam/TS-startup-template/blob/master/docs/images/WebServiceSwaggerDemo.png)
+_Create a simple **REST API Service** with **swagger** support_
 [**Download**](https://github.com/leocwlam/TS-startup-template/blob/master/docs/demos/IntegrationWebServiceDemo.zip)
+
+### **Swagger** ![Swagger Demo Image](https://github.com/leocwlam/TS-startup-template/blob/master/docs/images/WebServiceSwaggerDemo.png)
 
 ## Other
 * Setup the task application **[**system-task**](https://github.com/leocwlam/system-task)** ([npm]
+_Create a simple task typescript application_
