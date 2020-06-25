@@ -80,7 +80,7 @@
 `//const logger = container.get<AppLogger>(Type.AppLogger);`<br />
 `const logger = container.get<SampleLogger>(Type.AppLogger);`<br />
 
-[Download](https://github.com/leocwlam/TS-startup-template/blob/master/docs/demo/IntegrationLoggerDemo.zip)
+[Download](https://github.com/leocwlam/TS-startup-template/blob/master/docs/demos/IntegrationLoggerDemo.zip)
 
 ### Setup the project as **Service** **[system-service](https://github.com/leocwlam/system-service)** ([npm](https://www.npmjs.com/package/system-service))
 
