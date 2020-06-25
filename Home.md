@@ -52,7 +52,7 @@
 ## Project related Session
 * [CLI Command](https://github.com/leocwlam/TS-startup-template/wiki/CLI-Command)
 * [Configuration](https://github.com/leocwlam/TS-startup-template/wiki/Configuration)
-* [DI](https://github.com/leocwlam/TS-startup-template/wiki/DI)
+* [DI](https://github.com/leocwlam/TS-startup-template/wiki/DI-(Dependency-Injection))
 * [Integration](https://github.com/leocwlam/TS-startup-template/wiki/Integration)
 * [Logging](https://github.com/leocwlam/TS-startup-template/wiki/Logging)
 
