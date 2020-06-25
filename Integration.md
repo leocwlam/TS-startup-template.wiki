@@ -1,6 +1,4 @@
-# Integration
-
-## Very simple
+# Very simple
 <b>1.</b>&nbsp;Create your custom project.
 <details>
   <summary><strong>Click for detail</strong></summary>
@@ -31,8 +29,8 @@
 </details>
 
 
-## Example:
-### Integrate with **[**system-logger**](https://github.com/leocwlam/system-logger)** ([npm](https://www.npmjs.com/package/system-logger))
+# Example:
+## Integrate with **[**system-logger**](https://github.com/leocwlam/system-logger)** ([npm](https://www.npmjs.com/package/system-logger))
 
 [**Download**](https://github.com/leocwlam/TS-startup-template/blob/master/docs/demos/IntegrationLoggerDemo.zip)
 <details>
@@ -101,11 +99,11 @@
 `const logger = container.get<SampleLogger>(Type.AppLogger);`<br />
 </details>
 
-### Setup the project as **Service** **[**system-service**](https://github.com/leocwlam/system-service)** ([npm](https://www.npmjs.com/package/system-service))
+## Setup the project as **Service** **[**system-service**](https://github.com/leocwlam/system-service)** ([npm](https://www.npmjs.com/package/system-service))
 
-### Setup the project as **Web Service** with **[**express**](https://github.com/expressjs/express)** ([npm](https://www.npmjs.com/package/express)) and **swagger**
+## Setup the project as **Web Service** with **[**express**](https://github.com/expressjs/express)** ([npm](https://www.npmjs.com/package/express)) and **swagger**
 * **Swagger** ![Swagger Demo Image](https://github.com/leocwlam/TS-startup-template/blob/master/docs/images/WebServiceSwaggerDemo.png)
 [**Download**](https://github.com/leocwlam/TS-startup-template/blob/master/docs/demos/IntegrationWebServiceDemo.zip)
 
-### Other
+## Other
 * Setup the task application **[**system-task**](https://github.com/leocwlam/system-task)** ([npm]
