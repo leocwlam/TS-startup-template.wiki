@@ -1,6 +1,5 @@
-# Configuration
-## Simple Case
-### Add any new configuration values under **_src/app-config.json_** for app
+# Simple Case
+## Add any new configuration values under **_src/app-config.json_** for app
 The application can get the values as<br />
 `import { Type } from './di.type';`<br />
 `import { AppConfig } from './config/app-config';`<br />
@@ -8,7 +7,7 @@ The application can get the values as<br />
 ` `<br />
 `// appConfig.name gets the `**name**` value from `**_src/app-config.json_**<br />
 
-## Create the **custom Config**
+# Create the **custom Config**
 * Create the new **custom config** class and implement **Config** interface
 * Add the new **custom config** class for Dependency Injection (DI)
 * Start to consume the new **custom config** as **Simple Case**<br />
