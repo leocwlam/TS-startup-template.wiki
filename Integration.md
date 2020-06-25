@@ -36,7 +36,7 @@ _Create a simple application with external logging mechanism_
 <details>
   <summary><strong>Click for detail</strong></summary>
 
-* Create **[an empty integration-web-service-demo](https://github.com/leocwlam/TS-startup-template#installation)** project from **TS-startup-template**<br />
+* Create **[an empty integration-logger-demo](https://github.com/leocwlam/TS-startup-template#installation)** project from **TS-startup-template**<br />
 * `$ npm i system-logger --save`<br />
 * `$ npm i @types/system-logger--save-dev`<br />
 * Create **LoggerConfig** class under **src/config/logger-config.ts**<br />
