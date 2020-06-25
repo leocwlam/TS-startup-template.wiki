@@ -1,7 +1,10 @@
 # Integration
 
 ## Very simple
-1. Create your custom project<br />
+<b>1.</b>&nbsp;Create your custom project.
+<details>
+  <summary><strong>Click for detail</strong></summary>
+
 `$ git clone https://github.com/leocwlam/TS-startup-template.git project`<br />
 `$ cd project`<br />
 `$ git remote set-url origin https://github.com/tester/project.git`<br />
@@ -11,16 +14,27 @@
 `$ npx json -I -f app-config.json -e 'this.name="Project"'`<br />
 `$ npx json -I -f app-config.json -e 'this.description="Project descripotion"'`<br />
 `$ npm install`<br />
-1. Just install another npm component to this project and start using the installed component.<br />
+</details>
+
+<b>2.</b>&nbsp;Just install another npm component to this project and start using the installed component.
+<details>
+  <summary><strong>Click for detail</strong></summary>
+
 `$ npm i <PackageName> --save`
-1. If the **Package** requires the **Type Definition**, then needs to install `@Type/<PackageName>` or you need to implement the Type Definition under your project.<br />
+</details>
+
+<b>3.</b>&nbsp;If the **Package** requires the **Type Definition**, then needs to install `@Type/<PackageName>` or you need to implement the Type Definition under your project.
+<details>
+  <summary><strong>Click for detail</strong></summary>
+
 `$ npm i @Types/<PackageName> --save-dev`
+</details>
+
 
 ## Example:
 ### Integrate with **[**system-logger**](https://github.com/leocwlam/system-logger)** ([npm](https://www.npmjs.com/package/system-logger))
 
 [**Download**](https://github.com/leocwlam/TS-startup-template/blob/master/docs/demos/IntegrationLoggerDemo.zip)
-
 <details>
   <summary><strong>Click for detail</strong></summary>
 
