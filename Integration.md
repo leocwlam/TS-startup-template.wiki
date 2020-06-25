@@ -191,4 +191,9 @@
 > <details>
 >   <summary><strong>Click for detail</strong></summary>
 > 
+> * Create **[an empty integration-task-demo](https://github.com/leocwlam/TS-startup-template#installation)** project from **TS-startup-template**<br />
+> * `$ npm i system-task --save`<br />
+> * `$ npm i @types/system-task --save-dev`<br />
+> 
+> * Modify the start logic to integrate with system-task under **server.ts**<br />
 > </details>
