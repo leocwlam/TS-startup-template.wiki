@@ -104,7 +104,36 @@
 > <details>
 >   <summary><strong>Click for detail</strong></summary>
 > 
+> * Create **[an empty integration-service-demo](https://github.com/leocwlam/TS-startup-template#installation)** project from **TS-startup-template**<br />
+> * `$ npm i system-service --save`<br />
+> * `$ npm i @types/system-service --save-dev`<br />
+> 
+> * Create **ServiceConfig** class under **src/config/service-config.ts**<br />
+> 
+> * Create **DemoConsumer** class with listen queue logic under **src/demo-consumer.ts**
+> * Create **DemoService** class to monitor the service under **src/demo-service.ts**
+> 
+> * Add **DI Type** under **di.type.ts**<br />
+> `MessageConsumer: Symbol('MessageConsumer'),`<br />
+> `ServiceConfiguration: Symbol('ServiceConfiguration'),`<br />
+> `SystemService: Symbol('SystemService'),`<br />
+> 
+> * Modify **DI Config** under **di.config.ts**<br />
+> `import { DemoConsumer } from './demo-consumer';`<br />
+> `import { DemoService } from './demo-service';`<br />
+> `import { ServiceConfig } from './config/service-config';`<br />
+> `import { SystemService, ServiceConfiguration, MessageConsumer} from 'system-service';`<br />
+> `container.bind<MessageConsumer>(Type.MessageConsumer).to(DemoConsumer);`<br />
+> `container.bind<ServiceConfiguration>(Type.ServiceConfiguration).to(ServiceConfig);`<br />
+> `container.bind<SystemService>(Type.SystemService).to(DemoService);`<br />
+> 
+> * Modify **server.ts**<br />
+> `import { SystemService } from 'system-service';`<br />
+> `import { DemoService } from './demo-service';`<br />
+> `const demoService: DemoService = container.get<SystemService>(Type.SystemService);`<br />
+> `demoService.start();`<br />
 > </details>
+
 
 ## Setup the project as **Web Service** with **[**express**](https://github.com/expressjs/express)** ([npm](https://www.npmjs.com/package/express)) and **swagger**
 > _Create a simple **REST API Service** with **swagger** support_
