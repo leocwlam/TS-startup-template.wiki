@@ -49,7 +49,7 @@
 `app-config.json`<br />
 
 ***
-## Project related Session
+## Project related sessions
 * [CLI Command](https://github.com/leocwlam/TS-startup-template/wiki/CLI-Command)
 * [Configuration](https://github.com/leocwlam/TS-startup-template/wiki/Configuration)
 * [DI](https://github.com/leocwlam/TS-startup-template/wiki/DI-(Dependency-Injection))
