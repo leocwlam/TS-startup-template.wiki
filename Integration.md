@@ -17,7 +17,13 @@
 `$ npm i @Types/<PackageName> --save-dev`
 
 ## Example:
-### Integrate with **[system-logger](https://github.com/leocwlam/system-logger)** ([npm](https://www.npmjs.com/package/system-logger))
+### Integrate with **[**system-logger**](https://github.com/leocwlam/system-logger)** ([npm](https://www.npmjs.com/package/system-logger))
+
+[**Download**](https://github.com/leocwlam/TS-startup-template/blob/master/docs/demos/IntegrationLoggerDemo.zip)
+
+<details>
+  <summary><strong>Click for detail</strong></summary>
+
 * Create **[an empty integration-web-service-demo](https://github.com/leocwlam/TS-startup-template#installation)** project from **TS-startup-template**<br />
 * `$ npm i system-logger --save`<br />
 * `$ npm i @types/system-logger--save-dev`<br />
@@ -79,12 +85,13 @@
 `import { SampleLogger } from './lib/logger/sample-logger';`<br />
 `//const logger = container.get<AppLogger>(Type.AppLogger);`<br />
 `const logger = container.get<SampleLogger>(Type.AppLogger);`<br />
+</details>
 
-[Download](https://github.com/leocwlam/TS-startup-template/blob/master/docs/demos/IntegrationLoggerDemo.zip)
+### Setup the project as **Service** **[**system-service**](https://github.com/leocwlam/system-service)** ([npm](https://www.npmjs.com/package/system-service))
 
-### Setup the project as **Service** **[system-service](https://github.com/leocwlam/system-service)** ([npm](https://www.npmjs.com/package/system-service))
-
-### Setup the project as **Web Service** with **[express](https://github.com/expressjs/express)** ([npm](https://www.npmjs.com/package/express))
+### Setup the project as **Web Service** with **[**express**](https://github.com/expressjs/express)** ([npm](https://www.npmjs.com/package/express)) and **swagger**
+* **Swagger** ![Swagger Demo Image](https://github.com/leocwlam/TS-startup-template/blob/master/docs/images/WebServiceSwaggerDemo.png)
+[**Download**](https://github.com/leocwlam/TS-startup-template/blob/master/docs/demos/IntegrationWebServiceDemo.zip)
 
 ### Other
-* Setup the task application **[system-task](https://github.com/leocwlam/system-task)** ([npm]
+* Setup the task application **[**system-task**](https://github.com/leocwlam/system-task)** ([npm]
