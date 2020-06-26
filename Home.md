@@ -63,5 +63,5 @@ or
 * [DI](https://github.com/leocwlam/TS-startup-template/wiki/DI-(Dependency-Injection))
 * [Integration](https://github.com/leocwlam/TS-startup-template/wiki/Integration)
 * [Logging](https://github.com/leocwlam/TS-startup-template/wiki/Logging)
-
+* [License](https://github.com/leocwlam/TS-startup-template/wiki/License)
 ***
