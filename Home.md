@@ -27,15 +27,23 @@
 
 ***
 ## Create your new custom project from TS-startup-template
-`$ git clone https://github.com/leocwlam/TS-startup-template.git project`<br />
-`$ cd project                                                           `<br />
-`$ git remote set-url origin https://github.com/tester/project.git`<br />
-`$ npx json -I -f package.json -e 'this.name="Project"'`<br />
-`$ npx json -I -f package.json -e 'this.description="Project descripotion"'`<br />
+`$ git clone https://github.com/leocwlam/TS-startup-template.git NewProject`<br />
+`$ cd NewProject                                                           `<br />
+`$ git remote set-url origin https://github.com/tester/newproject.git`<br />
+`$ npx json -I -f package.json -e 'this.name="NewProject"'`<br />
+`$ npx json -I -f package.json -e 'this.description="New Project descripotion"'`<br />
 `$ npx json -I -f package.json -e 'this.version="1.0.0"'`<br />
-`$ npx json -I -f app-config.json -e 'this.name="Project"'`<br />
-`$ npx json -I -f app-config.json -e 'this.description="Project descripotion"'`<br />
+`$ npx json -I -f app-config.json -e 'this.name="New Project"'`<br />
+`$ npx json -I -f app-config.json -e 'this.description="New Project descripotion"'`<br />
 `$ npm install                                                          `<br />
+
+## Start your new custom project implementation
+* Modify the code under **src/server.ts**; add new files under **src** folder for your great idea.
+* Build your project at dev mode
+`$ npm run start:dev`<br />
+or 
+* Test your custom project continue
+`$ npm run test:dev`<br />
 
 ***
 ## Deploy your custom project
