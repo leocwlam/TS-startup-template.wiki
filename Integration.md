@@ -139,6 +139,7 @@
 > _Create a simple **REST API Service** with **swagger** support_
 [**Download**](https://github.com/leocwlam/TS-startup-template/blob/master/docs/demos/IntegrationWebServiceDemo.zip)
 > ### **Swagger** ![Swagger Demo Image](https://github.com/leocwlam/TS-startup-template/blob/master/docs/images/WebServiceSwaggerDemo.png)
+> **Note**: If you want to start up the service faster, you can stop to swagger code generate by setting up **"skipUpdateSwaggerJsonFile": true** under **swagger-config.json**.  Therefore, we need to setup **"skipUpdateSwaggerJsonFile": true** and copy the last swagger code generate **swagger.json** file during the deployment.
 > <details>
 >   <summary><strong>Click for detail</strong></summary>
 > 
